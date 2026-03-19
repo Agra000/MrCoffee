@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/reward.css">
+    <link rel="stylesheet" href="css/popup.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <title>Reward | Mr.Coffee</title>
+</head>
+<body>
+     <span class="material-symbols-outlined" id="menuBtn">
+        menu
+    </span>
+
+    <header id="navHeader">
+        <span class="material-symbols-outlined" id="closeBtn">
+            close
+        </span>
+        <a href="index.html"><h2 class="logo">MR.Co<span>ffee</span></h2></a>
+        <nav class="menu">
+            <a href="index.html" class="menu-list">Home</a>
+            <a href="reward.html" class="menu-list active">Rewards</a>
+            <a href="about.html" class="menu-list">About us</a>
+            <a href="menu.html" class="menu-list">Menu</a>
+            <button class="join-button" id="order">Order Now</button>
+        </nav>
+    </header>
+
+    <section class="rewards-page">
+        <h1>Special Reward</h1>
+
+        <div class="content">
+            <div class="download">
+                <a href="https://play.google.com/store/apps/details?id=com.dts.freefireth&hl=id"><img src="assets/googleplay.png" alt=""></a>
+                <a href="https://apps.apple.com/id/app/free-fire-8th-anniversary/id1300146617?l=id"><img src="assets/appstore.png" alt=""></a>
+            </div>
+
+            <div class="promo">
+                <div class="atas">
+                    <div class="promo-content">
+                        <div class="promo-gambar">
+                            <img src="assets/diskon30.png" alt="promo-1">
+                        </div>
+                        <div class="promo-info">
+                            <h3>30% For Students</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officiis esse 
+                                dignissimos cum veritatis ipsam veniam est ipsa, aperiam itaque blanditiis!
+                            </p>
+                            <div class="promo-footer">
+                                <button class="order-btn" data-item="Creamy Latte" onclick="alertDownload()">Check Now!</button>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <div class="promo-content">
+                        <div class="promo-gambar">
+                            <img src="assets/buy2get1.png" alt="promo-2">
+                        </div>
+                        <div class="promo-info">
+                            <h3>Buy Two Get One</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officiis esse 
+                                dignissimos cum veritatis ipsam veniam est ipsa, aperiam itaque blanditiis!
+                            </p>
+                            <div class="promo-footer">
+                                <button class="order-btn" data-item="Creamy Latte" onclick="alertDownload()">Check Now!</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="promo-content">
+                        <div class="promo-gambar">
+                            <img src="assets/7.png" alt="promo-3">
+                        </div>
+                        <div class="promo-info">
+                            <h3>7 AM Offers</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officiis esse 
+                                dignissimos cum veritatis ipsam veniam est ipsa, aperiam itaque blanditiis!
+                            </p>
+                            <div class="promo-footer">
+                                <button class="order-btn" data-item="Creamy Latte" onclick="alertDownload()">Check Now!</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bawah">
+                    <div class="promo-content">
+                        <div class="promo-gambar">
+                            <img src="assets/cashback.png" alt="promo-3">
+                        </div>
+                        <div class="promo-info">
+                            <h3>Cashback and Points</h3>
+                             <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officiis esse 
+                                dignissimos cum veritatis ipsam veniam est ipsa, aperiam itaque blanditiis!
+                            </p>
+                            <div class="promo-footer">
+                                <button class="order-btn" data-item="Creamy Latte" onclick="alertDownload()">Check Now!</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="promo-content">
+                        <div class="promo-gambar">
+                            <img src="assets/birday.png" alt="promo-3" id="birday-img">
+                        </div>
+                        <div class="promo-info">
+                            <h3>Birthday Coffee</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officiis esse 
+                                dignissimos cum veritatis ipsam veniam est ipsa, aperiam itaque blanditiis!
+                            </p>
+                            <div class="promo-footer">
+                                <button class="order-btn" data-item="Creamy Latte" onclick="alertDownload()">Check Now!</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="popup-overlay" id="elPopUp">
+        <div class="popup-container" style="max-width: 600px;">
+            <div class="popup-content">
+                <h2 class="popup-title">Download our apps now to get these awesome REWARD!!!</h2>
+                 <div class="download">
+                    <a href="https://play.google.com/store/apps/details?id=com.dts.freefireth&hl=id"><img src="assets/googleplay.png" alt=""></a>
+                    <a href="https://apps.apple.com/id/app/free-fire-8th-anniversary/id1300146617?l=id"><img src="assets/appstore.png" alt=""></a>
+                </div>
+                <button class="popup-button" id="BackButton">Back</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/popup.js"></script>
+</body>
+</html>

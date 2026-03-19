@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <title>Menu | Mr.Coffee</title>
+</head>
+<body>
+    <span class="material-symbols-outlined" id="menuBtn">
+        menu
+    </span>
+
+    <header id="navHeader">
+        <span class="material-symbols-outlined" id="closeBtn">
+            close
+        </span>
+        <a href="index.html"><h2 class="logo">MR.Co<span>ffee</span></h2></a>
+        <nav class="menu">
+            <a href="index.html" class="menu-list">Home</a>
+            <a href="reward.html" class="menu-list">Rewards</a>
+            <a href="about.html" class="menu-list">About us</a>
+            <a href="menu.html" class="menu-list active">Menu</a>
+            <button class="join-button" id="order">Order Now</button>
+        </nav>
+    </header>
+
+    <section class="menu-page"> 
+        <div class="menu-header">
+            <h1>Our Menu</h1>
+            <div class="menu-filter">
+                <button class="filter-btn active" data-filter="all">All Items</button>
+                <button class="filter-btn" data-filter="espresso">Espresso</button>
+                <button class="filter-btn" data-filter="frappe">Frappe</button>
+                <button class="filter-btn" data-filter="brewed">Brewed</button>
+                <button class="filter-btn" data-filter="bread">Bread & Meal</button>
+            </div>
+        </div>
+
+        <div class="menu-container">
+            <div class="menu-item espresso">
+                <img src="assets/black-coffee.png" alt="Kopi">
+                <div class="item-info">
+                    <h3>Sir Coffee</h3>
+                    <p>Rich and bold espresso shot</p>
+                    <div class="item-footer">
+                        <span>$5</span>
+                        <button class="order-btn" onclick="window.location.href='order.html'" data-item="kopi jir">Order</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item espresso">
+                <img src="assets/white-coffee.png" alt="White">
+                <div class="item-info">
+                    <h3>Mr White</h3>
+                    <p>Espresso with steamed milk</p>
+                    <div class="item-footer">
+                        <span>$5</span>
+                        <button class="order-btn" onclick="window.location.href='order.html'" data-item="Mr White">Order</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item frappe">
+                <img src="assets/matcha2.png" alt="El Matcha">
+                <div class="item-info">
+                    <h3>El Matcha</h3>
+                    <p>Iced frappe matcha green tea</p>
+                    <div class="item-footer">
+                        <span>$7</span>
+                        <button class="order-btn" onclick="window.location.href='order.html'" data-item="El Matcha">Order</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item frappe">
+                <img src="assets/vanilla.png" alt="vanilla Frappe">
+                <div class="item-info">
+                    <h3>vanilla Frappe</h3>
+                    <p>Chocolate coffee blended drink</p>
+                    <div class="item-footer">
+                        <span>$7</span>
+                        <button class="order-btn" onclick="window.location.href='order.html'" data-item="Mocha Frappe">Order</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item brewed">
+                <img src="assets/blackbrew.png" alt="Black Brew">
+                <div class="item-info">
+                    <h3>Black Brew</h3>
+                    <p>Freshly brewed black coffee</p>
+                    <div class="item-footer">
+                        <span>$6</span>
+                        <button class="order-btn" onclick="window.location.href='order.html'" data-item="Black Brew">Order</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item brewed">
+                <img src="assets/icebrew.png" alt="Cold Brew">
+                <div class="item-info">
+                    <h3>Cold Brew</h3>
+                    <p>Smooth slow-steeped coffee</p>
+                    <div class="item-footer">
+                        <span>$6</span>
+                        <button class="order-btn" onclick="window.location.href='order.html'" data-item="Cold Brew">Order</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-item bread">
+                <img src="assets/sandwich.png" alt="Miss Sand">
+                <div class="item-info">
+                    <h3>Miss Sand</h3>
+                    <p>Flaky French Sandwich</p>
+                    <div class="item-footer" style="width: 100%; margin-right: 90px;">
+                        <span>$8</span>
+                        <button class="order-btn" onclick="window.location.href='order.html'" data-item="Cold Brew">Order</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item bread">
+                <img src="assets/sausage.png" alt="King Meal">
+                <div class="item-info">
+                    <h3>King Meal</h3>
+                    <p>Savory sausage in flaky pastry</p>
+                    <div class="item-footer">
+                        <span>$10</span>
+                        <button class="order-btn" onclick="window.location.href='order.html'" data-item="King Meal">Order</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

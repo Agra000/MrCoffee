@@ -1,0 +1,217 @@
+body{
+    height: 165vh;
+}
+
+.aboutus-page{
+    padding: 80px 5% 40px;
+    min-height: 100vh;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 3%;
+}
+
+.aboutus-page > h1{
+    text-align: center;
+    font-size: 2.3em;
+    margin-bottom: 4%;
+}
+
+.aboutus-page .gambar-ceo > img{
+    width: 60vh;
+    border-radius: 90px;
+}
+
+.aboutus-page .content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+    padding: 0 10%;
+}
+
+.aboutus-page .about-ceo > h4{
+    margin-bottom: 6%;
+}
+
+.aboutus-page .about-ceo > h4 > span{
+    color: var(--warna-ffe);
+}
+
+.aboutus-page .visimisi{
+    display: flex;
+    margin-top: 8%;
+    gap: 3%;
+}
+
+.aboutus-page .misvis{
+    background-color: var(--warna-card);
+    box-shadow: var(--box-shadow-style);
+    padding: 3%;
+    border-radius: 10px;
+    transition: all .3s;
+}
+
+.aboutus-page .misvis:hover{
+    transform: translateY(-2px);
+    cursor: pointer;
+}
+
+.aboutus-page .misvis > h2{
+    text-align: center;
+    margin-bottom: 2%;
+}
+
+.aboutus-page .company-story{
+    margin-top: 8%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.aboutus-page .company-story > h1{
+    font-size: 2em;
+    text-align: center;
+}
+
+.aboutus-page .company-story > p{
+    text-align: center;
+}
+
+.aboutus-page .company-story > h1 > span{
+    color: var(--warna-ffe);
+}
+
+.misvis > h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+
+@media screen and (max-width: 1024px) {
+    .aboutus-page .content {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .aboutus-page .gambar-ceo img {
+        max-width: 350px;
+    }
+    
+    .aboutus-page .visimisi {
+        flex-direction: column;
+        gap: 20px;
+        padding: 0 85px;
+        margin: 13vh 0 ;
+        display: flex;
+        gap: 40px;
+    }
+
+    .aboutus-page .misvis {
+        text-align: center;
+    }
+
+    .company-story{
+        padding: 0 85px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .aboutus-page > h1 {
+        font-size: 2.2em;
+        margin-bottom: 10vh;
+    }
+    
+    .aboutus-page .about-ceo h4 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .aboutus-page .about-ceo p {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .aboutus-page .about-ceo h2 {
+        font-size: 1.8em;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .aboutus-page .misvis {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .aboutus-page .visimisi{
+        margin: 10vh 0;
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+    .aboutus-page > h1 {
+        font-size: 2em;
+        margin-bottom: 30px;
+    }
+    
+    .aboutus-page .content {
+        gap: 20px;
+    }
+    
+    .aboutus-page .about-ceo p {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .aboutus-page .about-ceo h2 {
+        font-size: 1.6em;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .aboutus-page .about-ceo h4 {
+        font-size: 1.1em;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .aboutus-page .misvis h2 {
+        font-size: 1.5em;
+    }
+    
+    .aboutus-page .company-story h1 {
+        font-size: 1.8em;
+    }
+
+    .gambar-ceo{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 30px 0;
+    }
+
+    #muka-ceo{
+        width: 100%;
+        border-radius: 150px;
+    }
+
+    p,
+    .company-story p {
+        text-align: left;
+        margin-top: 15px;
+    }
+
+    .aboutus-page .visimisi,
+    .company-story{
+        padding: 0 30px;
+    }
+}

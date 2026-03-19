@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/order.css">
+    <link rel="stylesheet" href="css/popup.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <title>Order | Mr.Coffee</title>
+</head>
+<body>
+    <span class="material-symbols-outlined" id="menuBtn">
+        menu
+    </span>
+
+    <header id="navHeader">
+        <span class="material-symbols-outlined" id="closeBtn">
+            close
+        </span>
+        <a href="index.html"><h2 class="logo">MR.Co<span>ffee</span></h2></a>
+        <nav class="menu">
+            <a href="index.html" class="menu-list">Home</a>
+            <a href="reward.html" class="menu-list">Rewards</a>
+            <a href="about.html" class="menu-list">About us</a>
+            <a href="menu.html" class="menu-list">Menu</a>
+            <button class="join-button active" id="order">Order Now</button>
+        </nav>
+    </header>
+
+    <section class="order-page">
+        <h1>Order</h1>
+        <form class="order-form" onsubmit="validation()">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" autocomplete="off">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" autocomplete="off">
+            </div>
+
+            <div class="form-group">
+                <label for="address">Delivery Address</label>
+                <textarea id="address" name="address" rows="3" placeholder="Enter your full address" autocomplete="off"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="coffeeType">Select Menu :</label>
+                <select id="coffeeType" name="coffeeType">
+                    <option value="" hidden>Select your coffee</option>
+                    <option value="SirCoffe">Sir Coffee - $5</option>
+                    <option value="MrWhite">Mr White - $5</option>
+                    <option value="ElMatcha">El Matcha - $7</option>
+                    <option value="MissSand">Miss Sand - $8</option>
+                    <option value="KingMeal">King Meal - $10</option>
+                    <option value="Vanilla">Vanilla Frappe - $7</option>
+                    <option value="BlackB">Black Brew - $6</option>
+                    <option value="ColdB">Cold Brew - $6</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Add-ons (Select up to 3)</label>
+                <div class="add-ons">
+                    <div class="add-on-option">
+                        <input type="checkbox" id="extraShot" name="addons" value="Extra Shot">
+                        <label for="extraShot">Extra Shot<span class="price-tag">+$1</span></label>
+                    </div>
+                    <div class="add-on-option">
+                        <input type="checkbox" id="whippedCream" name="addons" value="Whipped Cream">
+                        <label for="whippedCream">Whipped Cream <span class="price-tag">+$1</span></label>
+                    </div>
+                    <div class="add-on-option">
+                        <input type="checkbox" id="caramelDrizzle" name="addons" value="Caramel Drizzle">
+                        <label for="caramelDrizzle">Caramel Drizzle <span class="price-tag">+$1</span></label>
+                    </div>
+                    <div class="add-on-option">
+                        <input type="checkbox" id="vanillaSyrup" name="addons" value="Vanilla Syrup">
+                        <label for="vanillaSyrup">Vanilla Syrup <span class="price-tag">+$5</span></label>
+                    </div>
+                    <div class="add-on-option">
+                        <input type="checkbox" id="chocolateChips" name="addons" value="Chocolate Chips">
+                        <label for="chocolateChips">Chocolate Chips <span class="price-tag">+$3</span></label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="total-price">
+                Total: <span id="totalAmount">$0.00</span>
+            </div>
+
+            <button type="submit" class="submit-btn">Place Order</button>
+        </form>
+    </section>
+
+     <div class="popup-overlay" id="elPopUp">
+        <div class="popup-container">
+            <div class="popup-content">
+                <img src="assets/ceklis.png" alt="gambarnye" class="popup-image">
+                <h2 class="popup-title">Order Confirmation</h2>
+                <p class="popup-message">Your order has been received! Thank you for choosing Mr.Co<span>ffee!</span></p>
+                <button class="popup-button" id="BackButton">Back</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/order.js"></script>
+</body>
+</html>
